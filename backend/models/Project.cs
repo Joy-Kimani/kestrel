@@ -5,7 +5,7 @@ namespace backend.Models
 
   public class Project
     {
-        public Guid ProjectId { get; set; }
+        public Guid ProjectId { get; set; } = Guid.NewGuid();
         public Guid TeamId { get; set; }
         [ForeignKey(nameof(TeamId))]
         public Team Team { get; set; } = null!;

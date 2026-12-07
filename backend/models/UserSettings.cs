@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace backend.Models
 {
-    public class UserSettings
+    public class UserSetting
     {
         public Guid UserId {get; set;}
         [ForeignKey(nameof(UserId))]

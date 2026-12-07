@@ -2,9 +2,9 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace backend.Models
 {
-    public class AiReminders
+    public class AiReminder
     {
-        public Guid Id{get; set;}
+        public Guid Id{get; set;} = Guid.NewGuid();
         public Guid UserId{get; set;}
         [ForeignKey(nameof(UserId))]
         public User Users{get; set;} = null!;

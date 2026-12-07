@@ -4,7 +4,7 @@ namespace backend.Models{
 
     public class BugAttachment
     {
-        public Guid AttachmentId { get; set; }
+        public Guid AttachmentId { get; set; } = Guid.NewGuid();
         public Guid BugReportId { get; set; }
         [ForeignKey(nameof(BugReportId))]
         public BugReport BugReport {get; set;} = null!;

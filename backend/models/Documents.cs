@@ -2,9 +2,9 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace backend.Models
 {
-    public class Documents
+    public class Document
     {
-        public Guid Id{get; set;}
+        public Guid Id{get; set;} = Guid.NewGuid();
         public Guid ProjectId{get; set;}
         [ForeignKey(nameof(ProjectId))]
         public Project Projects{get; set;} = null!;

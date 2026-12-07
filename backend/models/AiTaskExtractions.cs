@@ -2,9 +2,9 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace backend.Models
 {
-    public class AiTaskExtractions
+    public class AiTaskExtraction
     {
-        public Guid Id{get; set;}
+        public Guid Id{get; set;} = Guid.NewGuid();
         public Guid BugReportId{get; set;}
         [ForeignKey(nameof(BugReportId))]
         public BugReport BugReports{get; set;} = null!;

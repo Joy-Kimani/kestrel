@@ -12,7 +12,7 @@ namespace backend.Models
     }
     public class User
     {
-        public Guid UserId { get; set; }
+        public Guid UserId { get; set; } = Guid.NewGuid();
         public Guid TeamId { get; set; }
 
         [Required]

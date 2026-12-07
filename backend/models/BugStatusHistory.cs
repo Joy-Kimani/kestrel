@@ -4,7 +4,7 @@ namespace backend.Models
 {
         public class BugStatusHistory
     {
-        public Guid Id { get; set; }
+        public Guid Id { get; set; } = Guid.NewGuid();
         public Guid BugReportId { get; set; }
         [ForeignKey(nameof(BugReportId))]
         public BugReport BugReport{get; set;} = null!;

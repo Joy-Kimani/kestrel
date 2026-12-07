@@ -8,7 +8,7 @@ namespace backend.Models
 
         public Guid? DocumentId { get; set; }
         [ForeignKey(nameof(DocumentId))]
-        public Documents? Document { get; set; }
+        public Document? Document { get; set; }
 
         public Guid? BugReportId { get; set; }
         [ForeignKey(nameof(BugReportId))]

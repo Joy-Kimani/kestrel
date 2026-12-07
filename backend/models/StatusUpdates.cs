@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace backend.Models
 {
-    public class StatusUpdates
+    public class StatusUpdate
     {
         public Guid Id{get; set;} = Guid.NewGuid();
         public Guid TeamId{get; set;}
